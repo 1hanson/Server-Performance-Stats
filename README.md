@@ -24,7 +24,7 @@ A Bash script that monitors and displays important Linux server performance stat
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/1hanson/Server-Performance-Stats.git
 ```
 
 Navigate into the project directory:
